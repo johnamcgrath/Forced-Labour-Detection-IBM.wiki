@@ -1,3 +1,3 @@
 [Home](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki)
 
-[test page 2](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/test-page-2)
+[Set up Jupyter Notebook](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Set-up-Jupyter-Notebook)
