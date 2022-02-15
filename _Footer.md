@@ -15,4 +15,4 @@ Under Guidance of:
 
 ***
 
-Intellectual Property of IBM.
+Intellectual Property of IBM^tm.
