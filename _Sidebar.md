@@ -5,3 +5,5 @@
 [Web Scraping](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Web-Scraping)
 
 [Requirements Document](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Requirements-Document)
+
+[Research Document](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Research-Document)
