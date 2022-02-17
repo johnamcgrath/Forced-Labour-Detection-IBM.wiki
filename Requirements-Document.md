@@ -1,5 +1,3 @@
-# **REQUIREMENTS DOCUMENT**
-
 ## GROUP 23-Project 12
 
 Ajchan Mamedov - CS Third Year
