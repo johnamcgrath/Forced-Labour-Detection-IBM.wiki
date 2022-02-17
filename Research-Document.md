@@ -12,13 +12,29 @@
 
 Git Version Control and GitHub Desktop Git Client to get started with Git quickly if you have 0 prior experience: [Getting Started with Git and GitHub Desktop](https://www.codecademy.com/article/what-is-git-and-github-desktop)
 
-Python Tutorial: [Python 3 Tutorial - Learn Python in 30 Minutes.](https://www.programiz.com/python-programming/tutorial)
+Python:
 
-Python IDE: [JetBrains PyCharm: Python IDE](https://www.jetbrains.com/pycharm/) (get pro version free with @tcd.ie JetBrains student account)
+[Python 3 Tutorial - Learn Python in 30 Minutes.](https://www.programiz.com/python-programming/tutorial)
+
+[JetBrains PyCharm: Python IDE](https://www.jetbrains.com/pycharm/)(get pro version free with @tcd.ie JetBrains student account)
+
+[Python Reference Documentation](https://www.w3schools.com/python/python_reference.asp)
+
+Regex (Regular Expressions):
+
+[Quick-Start: Regex Cheat Sheet](https://www.rexegg.com/regex-quickstart.html)
 
 Scrapy & Splash:
 
 [Web Scraping in Python using Scrapy (with multiple examples)](https://www.analyticsvidhya.com/blog/2017/07/web-scraping-in-python-using-scrapy/)
+
+[Scraping The Steam Game Store With Scrapy](https://www.zyte.com/blog/scraping-the-steam-game-store-with-scrapy/)
+
+[Scrapy Docs](https://docs.scrapy.org/en/latest/)
+
+[Scrapy spider crawling rules](https://doc.scrapy.org/en/latest/topics/spiders.html#scrapy.spiders.Rule)
+
+[Scrapy link extractors](https://doc.scrapy.org/en/latest/topics/link-extractors.html#topics-link-extractors)
 
 [Handling JavaScript In Scrapy With Splash](https://www.zyte.com/blog/handling-javascript-in-scrapy-with-splash/)
 
@@ -38,9 +54,9 @@ SpaCy tutorial:
 
 [spaCy 101: Everything you need to know · spaCy Usage Documentation](https://spacy.io/usage/spacy-101)
 
-## **Web Scraping (Michael &amp; Joe)**
+## **Web Scraping (Michael & Joe)**
 
-We could use APIs, but there&#39;s a different one for each site, and some don&#39;t offer REST APIs, so this is impractical for our project. We should use a general purpose web scraper.
+We could use APIs, but there's a different one for each site, and some don't offer REST APIs, so this is impractical for our project. We should use a general purpose web scraper.
 
 Example site to scrape: [Jobs | Locanto™ Job Market Ireland](https://www.locanto.ie/Jobs/J/)
 
