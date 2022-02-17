@@ -1,3 +1,5 @@
+## Quick Links
+
 [Home](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki)
 
 [Requirements Document](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Requirements-Document)
