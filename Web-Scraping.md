@@ -19,7 +19,9 @@ scrapy crawl spidername
 ```
 Extraction logic goes under the `parse()` function in spidername.py  
 Settings (e.g. feed/output type, user agent, etc.) go in settings.py  
+
 Note: when outputting to a file, written data is persistent between runs. So running the same spider twice without deleting the output file will result in duplicated data.  
+
 [Getting started guide](https://www.analyticsvidhya.com/blog/2017/07/web-scraping-in-python-using-scrapy/)  
 [Advanced example guide](https://www.zyte.com/blog/scraping-the-steam-game-store-with-scrapy/)  
 [Documentation](https://docs.scrapy.org/en/latest/)  
