@@ -23,6 +23,7 @@ Note: when outputting to a file, written data is persistent between runs. So run
 [Getting started guide](https://www.analyticsvidhya.com/blog/2017/07/web-scraping-in-python-using-scrapy/)  
 [Advanced example guide](https://www.zyte.com/blog/scraping-the-steam-game-store-with-scrapy/)  
 [Documentation](https://docs.scrapy.org/en/latest/)  
+[Crawling rules](https://doc.scrapy.org/en/latest/topics/spiders.html#scrapy.spiders.Rule)
 
 ## Beautiful Soup example
 
