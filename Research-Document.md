@@ -24,8 +24,7 @@ Regex (Regular Expressions):
 
 [Quick-Start: Regex Cheat Sheet](https://www.rexegg.com/regex-quickstart.html)
 
-Scrapy & Splash:
-
+Scrapy & Splash:  
 Scrapy syntax note: get() = extract_first() and getall() = extract() 
 
 [Web Scraping in Python using Scrapy (with multiple examples)](https://www.analyticsvidhya.com/blog/2017/07/web-scraping-in-python-using-scrapy/)
