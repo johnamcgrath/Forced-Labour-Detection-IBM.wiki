@@ -186,7 +186,7 @@ Connected dots on map would show source and destination locations of particularl
 
 ### 3.4.5 STRUCTURAL MODEL
 
-![](https://i.imgur.com/hq3oVk9.png)
+![SolutionComponentDesign.png](https://i.imgur.com/NU98yxh.png)  
 
 ### 3.5 Architectural Decisions
 
