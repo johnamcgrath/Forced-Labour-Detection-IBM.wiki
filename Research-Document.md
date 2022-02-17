@@ -26,6 +26,8 @@ Regex (Regular Expressions):
 
 Scrapy & Splash:
 
+Scrapy syntax note: get() = extract_first() and getall() = extract() 
+
 [Web Scraping in Python using Scrapy (with multiple examples)](https://www.analyticsvidhya.com/blog/2017/07/web-scraping-in-python-using-scrapy/)
 
 [Scraping The Steam Game Store With Scrapy](https://www.zyte.com/blog/scraping-the-steam-game-store-with-scrapy/)
