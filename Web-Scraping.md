@@ -27,7 +27,7 @@ Note: when outputting to a file, written data is persistent between runs. So run
 [Easy web scraping with Scrapy | ScrapingBee](https://www.scrapingbee.com/blog/web-scraping-with-scrapy/)  
 [Scraping The Steam Game Store With Scrapy](https://www.zyte.com/blog/scraping-the-steam-game-store-with-scrapy/)  
 [Scrapy Docs](https://docs.scrapy.org/en/latest/)  
-[Scrapy spider crawling rules](https://doc.scrapy.org/en/latest/topics/spiders.html#scrapy.spiders.Rule)  
+[Scrapy spider crawling](https://doc.scrapy.org/en/latest/topics/spiders.html#crawlspider)  
 [Scrapy link extractors](https://doc.scrapy.org/en/latest/topics/link-extractors.html#topics-link-extractors)  
 
 ## Beautiful Soup example
