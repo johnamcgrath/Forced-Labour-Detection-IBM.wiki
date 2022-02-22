@@ -22,6 +22,8 @@ Settings (e.g. feed/output type, user agent, etc.) go in settings.py
 
 Note: when outputting to a file, written data is persistent between runs. So running the same spider twice without deleting the output file will result in duplicated data.  
 
+[How to pass a user defined argument in scrapy spider](https://stackoverflow.com/a/41123138)
+
 [Scrapy Tutorial — Scrapy 2.5.1 documentation](https://doc.scrapy.org/en/latest/intro/tutorial.html)  
 [Web Scraping in Python using Scrapy (with multiple examples)](https://www.analyticsvidhya.com/blog/2017/07/web-scraping-in-python-using-scrapy/)  
 [Easy web scraping with Scrapy | ScrapingBee](https://www.scrapingbee.com/blog/web-scraping-with-scrapy/)  
