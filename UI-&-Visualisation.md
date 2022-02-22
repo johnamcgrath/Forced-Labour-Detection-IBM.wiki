@@ -1,0 +1,13 @@
+Python library plotly guides and info:
+
+[Getting Started with Plotly in Python](https://plotly.com/python/getting-started/)
+
+[Getting Started with Plot.ly. A Guided Walkthrough | Towards Data Science](https://towardsdatascience.com/getting-started-with-plot-ly-3c73706a837c)
+
+[Python Plotly Tutorial - JournalDev](https://www.journaldev.com/19692/python-plotly-tutorial)
+
+[Python Plotly tutorial](https://www.geeksforgeeks.org/python-plotly-tutorial/)
+
+[Plot Data From Csv](https://plotly.com/python/plot-data-from-csv/)
+
+[Jupyter Notebook Tutorial in Python - Plotly](https://plotly.com/python/ipython-notebook-tutorial/)
