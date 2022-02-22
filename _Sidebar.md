@@ -11,3 +11,5 @@
 [Web Scraping](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Web-Scraping)
 
 [Natural Language Processing](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Natural-Language-Processing)
+
+[UI & Visualisation](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/UI-&-Visualisation)
