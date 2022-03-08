@@ -3,7 +3,7 @@ Project by:
 * Michael Makarenko - CS Third Year   
 * Honglin Li  - CSB Third Year  
 * Ajchan Mamedov - CS Third Year  
-* Robert Jones - CS Second Year  
+* Robert Jones - CSB Second Year  
 * Joseph Hand  - CS Second Year  
 * Sheena O’Reilly  - CS Second Year  
 * Rían Walter – CS Second Year  
