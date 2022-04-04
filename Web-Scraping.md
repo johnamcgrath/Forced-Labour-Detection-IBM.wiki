@@ -1,3 +1,8 @@
+## CSV format:
+
+title, ad_id, desc, city, country
+
+
 ## Scrapy
 
 Packages:  
@@ -32,9 +37,6 @@ Note: when outputting to a file, written data is persistent between runs with -o
 [Scrapy spider crawling](https://doc.scrapy.org/en/latest/topics/spiders.html#crawlspider)  
 [Scrapy link extractors](https://doc.scrapy.org/en/latest/topics/link-extractors.html#topics-link-extractors)  
 
-## CSV format:
-
-title, ad_id, desc, city, country
 
 ## Beautiful Soup example
 
