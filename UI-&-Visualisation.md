@@ -26,3 +26,5 @@ cd path to folder with mainUI.py and NLP Output.
 python mainUI.py
 ```
 Output should be a web address insert into your browser to view the UI.
+
+Note: If running in Jupyter Notebook must set debug mode to false.
