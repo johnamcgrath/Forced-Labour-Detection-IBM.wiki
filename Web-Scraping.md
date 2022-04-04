@@ -20,7 +20,7 @@ scrapy crawl spidername
 Extraction logic goes under the `parse()` function in spidername.py  
 Settings (e.g. feed/output type, user agent, etc.) go in settings.py  
 
-Note: when outputting to a file, written data is persistent between runs. So running the same spider twice without deleting the output file will result in duplicated data.  
+Note: when outputting to a file, written data is persistent between runs with -o argument and overwrites any existing file with -O argument. Beware of duplicated data.
 
 [How to pass a user defined argument in scrapy spider](https://stackoverflow.com/a/41123138)
 
@@ -31,6 +31,10 @@ Note: when outputting to a file, written data is persistent between runs. So run
 [Scrapy Docs](https://docs.scrapy.org/en/latest/)  
 [Scrapy spider crawling](https://doc.scrapy.org/en/latest/topics/spiders.html#crawlspider)  
 [Scrapy link extractors](https://doc.scrapy.org/en/latest/topics/link-extractors.html#topics-link-extractors)  
+
+## CSV format:
+
+title, ad_id, desc, city, country
 
 ## Beautiful Soup example
 
