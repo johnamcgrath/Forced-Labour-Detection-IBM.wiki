@@ -24,5 +24,5 @@ pip install json
 ````
 cd path_to_location
 python mainUI.py
-```
+
 Output should be a web address insert into your browser to view the UI.
