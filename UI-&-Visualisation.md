@@ -27,4 +27,12 @@ python mainUI.py
 ```
 Output should be a web address insert into your browser to view the UI.
 
-Note: If running in Jupyter Notebook must set debug mode to false.
+Notes: If running in Jupyter Notebook must set debug mode to false.
+Change
+```
+app.run_server(debug=True)
+```
+To
+```
+app.run_server()
+```
