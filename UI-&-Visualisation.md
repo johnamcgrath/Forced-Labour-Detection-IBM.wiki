@@ -19,3 +19,9 @@ pip install plotly
 pip install dash
 pip install json
 ```
+
+## Running the UI
+````
+cd path_to_location
+python mainUI.py
+```
