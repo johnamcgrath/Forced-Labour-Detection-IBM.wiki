@@ -11,3 +11,11 @@ Python library plotly guides and info:
 [Plot Data From Csv](https://plotly.com/python/plot-data-from-csv/)
 
 [Jupyter Notebook Tutorial in Python - Plotly](https://plotly.com/python/ipython-notebook-tutorial/)
+
+## Dash and Plotly
+Packages:
+```
+pip install plotly
+pip install dash
+pip install json
+```
