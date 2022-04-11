@@ -19,10 +19,10 @@ pip install plotly
 pip install dash
 pip install json
 ```
-
+Have an assets folder in the same folder as the main program
 ## Running the UI
 ```
-cd path to folder with mainUI.py and NLP Output.
+cd path to folder with newUI.py and NLP Output.
 python mainUI.py
 ```
 Output should be a web address insert into your browser to view the UI.
