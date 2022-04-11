@@ -19,8 +19,9 @@ pip install plotly
 pip install dash
 pip install json
 ```
-Have an assets folder in the same folder as the main program
+
 ## Running the UI
+Have an assets folder in the same folder as the main program as in the repository
 ```
 cd path to folder with newUI.py and NLP Output.
 python mainUI.py
