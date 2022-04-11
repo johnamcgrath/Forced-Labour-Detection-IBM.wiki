@@ -24,7 +24,7 @@ pip install json
 Have an assets folder in the same folder as the main program as in the repository
 ```
 cd path to folder with newUI.py and NLP Output.
-python mainUI.py
+python main.py
 ```
 Output should be a web address insert into your browser to view the UI.
 
