@@ -12,4 +12,6 @@
 
 [Natural Language Processing](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Natural-Language-Processing)
 
+[Key Words/Phrases](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/Key-Words-Phrases)
+
 [UI & Visualisation](https://github.com/Zugidor/Forced-Labour-Detection-IBM/wiki/UI-&-Visualisation)
