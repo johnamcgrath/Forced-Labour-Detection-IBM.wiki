@@ -1,4 +1,4 @@
-**Keywords and Phrases**
+**Key Words/Phrases**
 
 | **Accommodation Provided** | **Working hours** |
 | --- | --- |
