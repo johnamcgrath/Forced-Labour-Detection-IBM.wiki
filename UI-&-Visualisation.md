@@ -13,27 +13,29 @@ Python library plotly guides and info:
 [Jupyter Notebook Tutorial in Python - Plotly](https://plotly.com/python/ipython-notebook-tutorial/)
 
 ## Dash and Plotly
+
 Packages:
-```
+```bash
 pip install plotly
 pip install dash
 pip install json
 ```
 
 ## Running the UI
+
 Have an assets folder in the same folder as the main program as in the repository
-```
-cd path to folder with newUI.py and NLP Output.
+```bash
+cd [path to folder with newUI.py and NLP Output]
 python main.py
 ```
 Output should be a web address insert into your browser to view the UI.
 
 Notes: If running in Jupyter Notebook must set debug mode to false.
 Change
-```
+```python
 app.run_server(debug=True)
 ```
 To
-```
+```python
 app.run_server()
 ```
