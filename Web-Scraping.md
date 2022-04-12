@@ -6,20 +6,20 @@ title, ad_id, desc, city, country, date, sector
 ## Scrapy
 
 Packages:  
-```
+```bash
 pip install scrapy
-```  
-Creating a Scrapy project:  
 ```
+Creating a Scrapy project:  
+```bash
 scrapy startproject projectname
 ```
 Creating a spider:
-```
+```bash
 cd projectname/projectname/spiders/
 scrapy genspider spidername www.example.com
 ```
 Running a spider:
-```
+```bash
 scrapy crawl spidername -O filename.csv
 ```
 Our scrapy project is called `scrapy_eg`, and the spider is called `locanto` so for for this specifically, use:
@@ -47,7 +47,7 @@ Note: when outputting to a file, written data is persistent between runs with -o
 ## Beautiful Soup mini-example
 
 Packages:
-```
+```bash
 pip install requests
 pip install bs4
 ```
