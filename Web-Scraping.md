@@ -23,7 +23,7 @@ Running a spider:
 scrapy crawl spidername -O filename.csv
 ```
 Our scrapy project is called `scrapy_eg`, and the spider is called `locanto` so for for this specifically, use:
-```
+```bash
 cd Web\ Scraper/scrapy_eg/scrapy_eg/spiders
 scrapy crawl locanto -O filename.csv
 ```
