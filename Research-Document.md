@@ -12,7 +12,7 @@
 
 Git Version Control and GitHub Desktop Git Client to get started with Git quickly if you have 0 prior experience: [Getting Started with Git and GitHub Desktop](https://www.codecademy.com/article/what-is-git-and-github-desktop)
 
-Python:
+### Python:
 
 [Python 3 Tutorial - Learn Python in 30 Minutes.](https://www.programiz.com/python-programming/tutorial)
 
@@ -24,8 +24,8 @@ Regex (Regular Expressions):
 
 [Quick-Start: Regex Cheat Sheet](https://www.rexegg.com/regex-quickstart.html)
 
-Scrapy:  
-Scrapy syntax note: get() = extract_first() and getall() = extract() 
+### Scrapy:  
+Scrapy syntax note: `get()` is the same as `extract_first()` and `getall()` is the same as extract() 
 
 [Web Scraping in Python using Scrapy (with multiple examples)](https://www.analyticsvidhya.com/blog/2017/07/web-scraping-in-python-using-scrapy/)
 
