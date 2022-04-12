@@ -1,7 +1,7 @@
 ## Installation
 ### IBM Watson
 ```
-pip install --upgrade "ibm-watson>=5.3.0"
+pip install --upgrade "ibm-watson>=6.0.0"
 ```
 ### dotenv for importing API key from .env
 ```
