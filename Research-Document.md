@@ -24,7 +24,7 @@ Regex (Regular Expressions):
 
 [Quick-Start: Regex Cheat Sheet](https://www.rexegg.com/regex-quickstart.html)
 
-Scrapy & Splash:  
+Scrapy:  
 Scrapy syntax note: get() = extract_first() and getall() = extract() 
 
 [Web Scraping in Python using Scrapy (with multiple examples)](https://www.analyticsvidhya.com/blog/2017/07/web-scraping-in-python-using-scrapy/)
@@ -45,17 +45,13 @@ Jupyter Notebook:
 
 [Project Jupyter | Installing Jupyter](https://jupyter.org/install)
 
-Plotly tutorials:
+Plotly:
 
 [Python Plotly tutorial](https://www.geeksforgeeks.org/python-plotly-tutorial/)
 
 [Plot Data From Csv](https://plotly.com/python/plot-data-from-csv/)
 
-SpaCy tutorial:
-
-[spaCy 101: Everything you need to know · spaCy Usage Documentation](https://spacy.io/usage/spacy-101)
-
-## **Web Scraping (Michael & Joe)**
+## **Web Scraping**
 
 We could use APIs, but there's a different one for each site, and some don't offer REST APIs, so this is impractical for our project. We should use a general purpose web scraper.
 
@@ -72,22 +68,25 @@ According to the below resources, if we are to build our own web scraper, we wou
 
 A potential alternative is the ParseHub API, but since it's limited to 5 requests per second with a 25/sec queue, it's not scalable nor practical.
 
-## **Natural Language Processing (Ajchan & Honglin)**
+## **Natural Language Processing**
 
 Main tool:
 
-- [NLTK](https://www.nltk.org/), [CoreNLP](https://stanfordnlp.github.io/CoreNLP/), and [SpaCy](https://spacy.io/) are NLP libraries. CoreNLP is built on Java with Python compatibility. SpaCy is easiest to work with, being object rather than string based. NLTK is more flexible. SpaCy and CoreNLP perform better than NLTK. CoreNLP only supports 8 languages. The latest SpaCy supports 64+ languages. We will likely use **SpaCy**.
+- [IBM Cloud](https://cloud.ibm.com/)
 
 
-Other useful tools:
+Other potentially useful tools:
 
-- [Keras](https://keras.io/) & [PyTorch](https://pytorch.org/) are Machine Learning APIs, PyTorch is low-level and more mathematical while Keras is more high-level. Keras can work on top of Tensorflow or Theano. **Keras** is more appropriate for us. It can be used with SpaCy
-- [Gensim](https://radimrehurek.com/gensim/) is a package primarily for topic modelling. **Gensim** can be used with SpaCy.
+- [NLTK](https://www.nltk.org/), [CoreNLP](https://stanfordnlp.github.io/CoreNLP/), and [SpaCy](https://spacy.io/) are NLP libraries. CoreNLP is built on Java with Python compatibility. SpaCy is easiest to work with, being object rather than string based. NLTK is more flexible. SpaCy and CoreNLP perform better than NLTK. CoreNLP only supports 8 languages. The latest SpaCy supports 64+ languages.
+- [Keras](https://keras.io/) & [PyTorch](https://pytorch.org/) are Machine Learning APIs, PyTorch is low-level and more mathematical while Keras is more high-level. Keras can work on top of Tensorflow or Theano.
+- [Gensim](https://radimrehurek.com/gensim/) is a package primarily for topic modelling. Gensim can be used with SpaCy.
 
-## **Visualisation (Sheena & Rían)**
+## **Visualisation**
 
-Visualisation tool; Plotly.py:
+Visualisation tool; Python Plotly-Dash:
 
 [GitHub - plotly.py: The interactive graphing library for Python](https://github.com/plotly/plotly.py)
 
 [Plotly Python Graphing Library](https://plotly.com/python/)
+
+[Dash Overview](https://plotly.com/dash/)
